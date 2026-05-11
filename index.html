@@ -1,0 +1,132 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Against All</title>
+
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+
+    
+
+    <!-- CSS -->
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+    <!-- HEADER -->
+    <header>
+        <h1>Against All</h1>
+
+        <!-- NAV -->
+        <nav>
+            <ul>
+                <li><a href="#inicio">Inicio</a></li>
+                <li><a href="#productos">Productos</a></li>
+                <li><a href="#resenas">Reseñas</a></li>
+                <li><a href="#contacto">Contacto</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <!-- MAIN -->
+    <main>
+
+        <!-- SECTION HERO -->
+        <section id="inicio" class="hero">
+            <img src="img/montañas.jpg" alt="montañas">
+            <h2>Against All</h2>
+            <p>Camperas contra todo entorno al que nos enfrentemos</p>
+        </section>
+
+        <!-- SECTION PRODUCTOS -->
+        <section id="productos" class="productos">
+            <h2>Productos</h2>
+
+            <div class="contenedor-cards">
+
+                <article class="card">
+                    <img src="img/campera1.jpg" alt="Producto 1">
+                    <h3>Mount</h3>
+                    <p>Util en alturas y contra lluvias.</p>
+                </article>
+
+                <article class="card">
+                    <img src="img/campera2.jpg" alt="Producto 2">
+                    <h3>Mount Dama</h3>
+                    <p>Util en alturas y contra lluvias.</p>
+                </article>
+
+                <article class="card">
+                    <img src="img/campera3.jpg" alt="Producto 3">
+                    <h3>Cooler</h3>
+                    <p>Ideal para climas frios.</p>
+                </article>
+
+                <article class="card">
+                    <img src="img/campera4.jpg" alt="Producto 4">
+                    <h3>Onyx</h3>
+                    <p>Combinación Urbana.</p>
+                </article>
+
+            </div>
+        </section>
+
+        <!-- SECTION RESEÑAS -->
+        <section id="resenas" class="resenas">
+            <h2>Reseñas</h2>
+
+            <div class="grid-resenas">
+
+                <article class="review">
+                    <h3>María</h3>
+                    <p>Excelente diseño y muy adaptable.</p>
+                </article>
+
+                <article class="review">
+                    <h3>Juan</h3>
+                    <p>Funciona perfectamente.</p>
+                </article>
+
+                <article class="review">
+                    <h3>Lucía</h3>
+                    <p>Muy buena detención de la lluvia.</p>
+                </article>
+
+                <article class="review">
+                    <h3>Pedro</h3>
+                    <p>Buen cuidado de objetos personales.</p>
+                </article>
+
+            </div>
+        </section>
+
+        <!-- SECTION CONTACTO -->
+        <section id="contacto" class="contacto">
+            <h2>Contacto</h2>
+
+            <!-- Formspree -->
+            <form action="https://formspree.io/f/xeennjbn" method="POST">
+
+                <input type="text" name="nombre" placeholder="Nombre" required>
+
+                <input type="email" name="email" placeholder="Correo electrónico" required>
+
+                <textarea name="mensaje" rows="6" placeholder="Escribí tu mensaje" required></textarea>
+
+                <button type="submit">Enviar</button>
+            </form>
+        </section>
+
+    </main>
+
+    <!-- FOOTER -->
+    <footer>
+        <p>© 2026 Tienda Creativa - Todos los derechos reservados.</p>
+    </footer>
+
+</body>
+</html>

@@ -30,6 +30,11 @@
                 <li><a href="#contacto">Contacto</a></li>
             </ul>
         </nav>
+        <div class="carrito">
+        🛒 Productos: <span id="contador">0</span>
+        <br>
+        💲 Total: $<span id="total-precio">0</span>
+        </div>
     </header>
 
     <!-- MAIN -->
@@ -48,32 +53,79 @@
 
             <div class="contenedor-cards">
 
-                <article class="card">
+                <article class="card" data-precio="120000">
                     <img src="img/campera1.jpg" alt="Producto 1">
                     <h3>Mount</h3>
                     <p>Util en alturas y contra lluvias.</p>
+                    <h4>$120000</h4>
+
+
+                    <div class="controles">
+
+                    <button class="menos">-</button>
+
+                    <span class="cantidad">0</span>
+
+                    <button class="mas">+</button>
+
+                    </div>
                 </article>
 
-                <article class="card">
+                <article class="card" data-precio="120000">
                     <img src="img/campera2.jpg" alt="Producto 2">
                     <h3>Mount Dama</h3>
                     <p>Util en alturas y contra lluvias.</p>
+                    <h4>$120000</h4>
+
+                    <div class="controles">
+
+                    <button class="menos">-</button>
+
+                    <span class="cantidad">0</span>
+
+                    <button class="mas">+</button>
+
+                    </div>
                 </article>
 
-                <article class="card">
+                <article class="card" data-precio="140000">
                     <img src="img/campera3.jpg" alt="Producto 3">
                     <h3>Cooler</h3>
                     <p>Ideal para climas frios.</p>
+                    <h4>$140000</h4>
+
+                    <div class="controles">
+
+                    <button class="menos">-</button>
+
+                    <span class="cantidad">0</span>
+
+                    <button class="mas">+</button>
+
+                    </div>
                 </article>
 
-                <article class="card">
+                <article class="card" data-precio="100000">
                     <img src="img/campera4.jpg" alt="Producto 4">
                     <h3>Onyx</h3>
                     <p>Combinación Urbana.</p>
+                    <h4>$100000</h4>
+
+                    <div class="controles">
+
+                    <button class="menos">-</button>
+
+                    <span class="cantidad">0</span>
+
+                    <button class="mas">+</button>
+
+                    </div>
                 </article>
 
             </div>
         </section>
+
+
 
         <!-- SECTION RESEÑAS -->
         <section id="resenas" class="resenas">
@@ -127,6 +179,6 @@
     <footer>
         <p>© 2026 Tienda Creativa - Todos los derechos reservados.</p>
     </footer>
-
+    <script src="script.js"></script>
 </body>
 </html>

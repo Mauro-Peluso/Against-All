@@ -24,6 +24,12 @@ header h1 {
     margin-bottom: 15px;
 }
 
+.carrito {
+    margin-top: 15px;
+    font-size: 1.2rem;
+    font-weight: bold;
+}
+
 /* NAV */
 nav ul {
     list-style: none;
@@ -99,6 +105,19 @@ section h2 {
 .card h3,
 .card p {
     padding: 10px 15px;
+}
+
+.controles{
+    display:flex;
+    justify-content:center;
+    gap:10px;
+    padding:15px;
+}
+
+.controles button{
+    width:35px;
+    height:35px;
+    cursor:pointer;
 }
 
 /* RESEÑAS - GRID */
